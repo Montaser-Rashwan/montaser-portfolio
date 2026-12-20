@@ -143,6 +143,16 @@ a{color:inherit;text-decoration:none}
 .skills-group{margin-top:22px}
 .skills-group h3{font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);font-weight:600;margin:0 0 10px}
 .skills{margin:0}
+.experience{padding:80px 0;border-top:1px solid var(--line);margin-top:60px}
+.experience h2{font-family:'Fraunces',Georgia,serif;font-size:clamp(1.7rem,3vw,2.4rem);font-weight:600;letter-spacing:-.02em;margin:0}
+.exp-list{display:grid;gap:28px}
+.exp-item{border-left:2px solid var(--line);padding-left:18px}
+.exp-head{display:flex;flex-wrap:wrap;align-items:baseline;gap:10px;margin-bottom:8px}
+.exp-head h3{font-size:17px;margin:0;font-weight:600;color:var(--ink)}
+.exp-meta{font-size:13px;color:var(--muted)}
+.exp-item p{margin:0;color:#3d3833;font-size:15px;max-width:62ch}
+body[dir="rtl"] .exp-item{border-left:0;border-right:2px solid var(--line);padding-left:0;padding-right:18px}
+body[dir="rtl"] .experience h2{font-family:'IBM Plex Sans Arabic',sans-serif;letter-spacing:0}
 
 /* contact */
 .contact{background:var(--ink);color:#f4f1ec;padding:84px 0;border-radius:26px 26px 0 0}
@@ -419,6 +429,30 @@ body[dir="rtl"] .eyebrow{letter-spacing:.04em}
           </div>
         </article>
 
+      </div>
+    </div>
+  </section>
+
+  <section id="experience" class="experience">
+    <div class="wrap about-inner">
+      <div>
+        <h2 data-en="Experience" data-ar="الخبرة">Experience</h2>
+      </div>
+      <div class="exp-list">
+        <div class="exp-item">
+          <div class="exp-head">
+            <h3 data-en="Flutter Developer" data-ar="مطوّر فلاتر">Flutter Developer</h3>
+            <span class="exp-meta" data-en="Freelance · 2020 – 2022" data-ar="عمل حر · 2020 – 2022">Freelance · 2020 – 2022</span>
+          </div>
+          <p data-en="Cross-platform mobile apps with Flutter/Dart, Firebase auth and realtime database, full lifecycle from concept to deployment." data-ar="تطبيقات موبايل متعددة المنصات بـ Flutter وDart، ومصادقة Firebase وقاعدة بيانات لحظية، ودورة تطوير كاملة من الفكرة للنشر.">Cross-platform mobile apps with Flutter/Dart, Firebase auth and realtime database, full lifecycle from concept to deployment.</p>
+        </div>
+        <div class="exp-item">
+          <div class="exp-head">
+            <h3 data-en="Front-end Developer" data-ar="مطوّر واجهات أمامية">Front-end Developer</h3>
+            <span class="exp-meta" data-en="Freelance · Oct 2022 – Oct 2026" data-ar="عمل حر · أكتوبر 2022 – أكتوبر 2026">Freelance · Oct 2022 – Oct 2026</span>
+          </div>
+          <p data-en="Responsive web interfaces with React.js, Next.js, TypeScript and modern CSS; API integrations, state management, cross-browser performance." data-ar="واجهات ويب متجاوبة بـ React.js وNext.js وTypeScript وCSS حديث، وتكامل مع واجهات API، وإدارة حالة، وأداء متوافق مع كل المتصفحات.">Responsive web interfaces with React.js, Next.js, TypeScript and modern CSS; API integrations, state management, cross-browser performance.</p>
+        </div>
       </div>
     </div>
   </section>

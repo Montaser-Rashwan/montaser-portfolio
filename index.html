@@ -137,6 +137,12 @@ a{color:inherit;text-decoration:none}
 .about-copy p{margin:0 0 18px;color:#3d3833;font-size:16px;max-width:66ch}
 .skills{list-style:none;padding:0;margin:26px 0 0;display:flex;flex-wrap:wrap;gap:8px}
 .skills li{font-size:13px;color:var(--muted);border:1px solid var(--line);border-radius:999px;padding:6px 13px;background:#fff}
+.profile-facts{list-style:none;padding:0;margin:0 0 26px;display:grid;gap:12px}
+.profile-facts li{display:grid;grid-template-columns:120px 1fr;gap:16px;align-items:baseline;font-size:15px;color:#3d3833}
+.profile-facts .k{font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+.skills-group{margin-top:22px}
+.skills-group h3{font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);font-weight:600;margin:0 0 10px}
+.skills{margin:0}
 
 /* contact */
 .contact{background:var(--ink);color:#f4f1ec;padding:84px 0;border-radius:26px 26px 0 0}
@@ -178,6 +184,7 @@ body[dir="rtl"] .eyebrow{letter-spacing:.04em}
   .hero h1{max-width:none}
   .facts{display:grid;grid-template-columns:1fr 1fr;gap:22px}
   .contact{padding:60px 0;border-radius:20px 20px 0 0}
+  .profile-facts li{grid-template-columns:1fr;gap:3px}
 }
 
 </style>
@@ -203,7 +210,7 @@ body[dir="rtl"] .eyebrow{letter-spacing:.04em}
 
   <section class="hero">
     <div class="wrap">
-      <p class="eyebrow" data-en="Storefront themes · UI kits · Full-stack templates" data-ar="قوالب متاجر · واجهات · قوالب متكاملة">Storefront themes · UI kits · Full-stack templates</p>
+      <p class="eyebrow" data-en="Full Stack AI Web Developer · Minya, Egypt" data-ar="مطوّر ويب فل ستاك بالذكاء الاصطناعي · المنيا، مصر">Full Stack AI Web Developer · Minya, Egypt</p>
       <h1 data-en="Arabic-first commerce design, built to ship." data-ar="تصميم عربي أولًا للمتاجر، جاهز للتشغيل.">Arabic-first commerce design, built to ship.</h1>
       <p class="lede" data-en="I design and build storefront themes for the Zid ecommerce platform, RTL dashboard UI kits, HTML templates and small full-stack products. Seven themes of mine are published on the Zid Theme Market." data-ar="أصمّم وأبني قوالب متاجر لمنصة زد، وواجهات لوحات تحكم عربية، وقوالب HTML، وتطبيقات متكاملة صغيرة. سبعة قوالب لي منشورة في سوق ثيمات زد.">
         I design and build storefront themes for the Zid ecommerce platform, RTL dashboard UI kits, HTML templates and small full-stack products. Seven themes of mine are published on the Zid Theme Market.
@@ -422,16 +429,34 @@ body[dir="rtl"] .eyebrow{letter-spacing:.04em}
         <h2 data-en="About" data-ar="نبذة">About</h2>
       </div>
       <div class="about-copy">
-        <p data-en="I'm Montaser Rashwan, a full-stack developer in Minya, Egypt. I build Arabic-first digital products: ecommerce themes for the Zid platform, dashboard UI kits, HTML templates and small SaaS apps." data-ar="أنا منتصر رشوان، مطوّر فل ستاك من المنيا في مصر. أبني منتجات رقمية عربية أولًا: قوالب متاجر لمنصة زد، واجهات لوحات تحكم، قوالب HTML، وتطبيقات SaaS صغيرة.">I'm Montaser Rashwan, a full-stack developer in Minya, Egypt. I build Arabic-first digital products: ecommerce themes for the Zid platform, dashboard UI kits, HTML templates and small SaaS apps.</p>
+        <p data-en="I'm Montaser Rashwan, a Full Stack AI Web Developer based in Minya, Egypt. I build Arabic-first digital products: ecommerce themes for the Zid platform, dashboard UI kits, HTML templates and small SaaS apps." data-ar="أنا منتصر رشوان، مطوّر ويب فل ستاك بالذكاء الاصطناعي من المنيا في مصر. أبني منتجات رقمية عربية أولًا: قوالب متاجر لمنصة زد، واجهات لوحات تحكم، قوالب HTML، وتطبيقات SaaS صغيرة.">I'm Montaser Rashwan, a Full Stack AI Web Developer based in Minya, Egypt. I build Arabic-first digital products: ecommerce themes for the Zid platform, dashboard UI kits, HTML templates and small SaaS apps.</p>
         <p data-en="Everything I ship is RTL from the first line, tested on mobile, and documented so a merchant or a developer can install it without me. My themes pass Zid's own theme validator before they go to review, and my templates ship with a usage guide." data-ar="كل حاجة بسلّمها RTL من أول سطر، متجرّبة على الموبايل، ومتوثقة عشان التاجر أو المطور يثبتها من غيري. قوالبي بتعدّي فحص زد الرسمي قبل المراجعة، والقوالب بتيجي مع دليل استخدام.">Everything I ship is RTL from the first line, tested on mobile, and documented so a merchant or a developer can install it without me. My themes pass Zid's own theme validator before they go to review, and my templates ship with a usage guide.</p>
-        <ul class="skills">
-          <li>Zid theme development (Jinja)</li>
-          <li>Next.js &amp; React + Tailwind</li>
-          <li>React Native (Expo)</li>
-          <li>Node, Express &amp; Postgres</li>
-          <li>RTL &amp; bilingual UX</li>
-          <li>Design systems &amp; Figma tokens</li>
+        <ul class="profile-facts">
+          <li><span class="k" data-en="Role" data-ar="المسمى">Role</span><span class="v">Full Stack AI Web Developer</span></li>
+          <li><span class="k" data-en="Location" data-ar="الموقع">Location</span><span class="v" data-en="Minya, Egypt" data-ar="المنيا، مصر">Minya, Egypt</span></li>
+          <li><span class="k" data-en="Education" data-ar="التعليم">Education</span><span class="v" data-en="BSc Computer Science, Minya University, 2017" data-ar="بكالوريوس علوم الحاسب، جامعة المنيا، 2017">BSc Computer Science, Minya University, 2017</span></li>
         </ul>
+        <div class="skills-group">
+          <h3 data-en="Languages &amp; frameworks" data-ar="اللغات وأطر العمل">Languages &amp; frameworks</h3>
+          <ul class="skills">
+            <li>JavaScript</li>
+            <li>TypeScript</li>
+            <li>Python</li>
+            <li>HTML</li>
+            <li>CSS</li>
+            <li>Bootstrap 5</li>
+            <li>Next.js</li>
+            <li>React.js</li>
+          </ul>
+        </div>
+        <div class="skills-group">
+          <h3 data-en="AI tools &amp; AI-assisted development" data-ar="أدوات الذكاء الاصطناعي والتطوير بمساعدتها">AI tools &amp; AI-assisted development</h3>
+          <ul class="skills">
+            <li data-en="AI-assisted development" data-ar="التطوير بمساعدة الذكاء الاصطناعي">AI-assisted development</li>
+            <li data-en="Prompting &amp; AI workflows" data-ar="كتابة الأوامر وسير عمل بالذكاء الاصطناعي">Prompting &amp; AI workflows</li>
+            <li data-en="AI tools in the daily build" data-ar="أدوات الذكاء الاصطناعي في البناء اليومي">AI tools in the daily build</li>
+          </ul>
+        </div>
       </div>
     </div>
   </section>
@@ -447,6 +472,8 @@ body[dir="rtl"] .eyebrow{letter-spacing:.04em}
         <a href="https://themes.zid.sa/ar-sa/browse?search=Montaser" target="_blank" rel="noopener">Zid Theme Market</a>
         <a href="https://www.agensi.io/creators/montaser-rashwan" target="_blank" rel="noopener">Agensi</a>
         <a href="https://codepen.io/Montaser-Fath_Allh-Mahmoud" target="_blank" rel="noopener">CodePen</a>
+        <a href="https://wa.link/gvue4v" target="_blank" rel="noopener">WhatsApp</a>
+        <a href="https://drive.google.com/file/d/1hYjI6ZoJrUlW538E1zwwOqW-UBEBjx99/view?usp=drive_link" target="_blank" rel="noopener">NTI certificate</a>
       </div>
     </div>
   </section>
